@@ -191,6 +191,6 @@ Only after Velmora restored the Alliance did Bell awaken and return to active li
 
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/8600c354-eac6-4cb7-afd4-c6687126c48f" />
 
-[Back to Overlord](../overlords.md)
+[Back to Bell](Bellindex.md)
 
 ---

@@ -4,6 +4,8 @@ Queen Cruel carries a god-blessed weapon that she picked up in one of her victor
 
 ### [Queen_Cruel](Queen_Cruel.md)
 
+### [Army](army/armyindex.md)
+
 
 [Back to Overlord](../../overlords.md)
 

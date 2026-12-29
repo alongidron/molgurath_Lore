@@ -124,4 +124,4 @@ When Urmeth was finally freed, it was Isyra who stood beside him, guiding him ba
 And through this act—through strength, patience, and resolve—Isyra reclaimed everything she had once lost.
 
 <img width="1000" height="800" alt="image" src="https://github.com/user-attachments/assets/a65d8c36-1d60-40d0-82b9-a09f09af2868" />
-[Back to Overlord](../overlords.md)
+[Back to Isyra](Isyraindex.md)
