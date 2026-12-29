@@ -483,6 +483,6 @@ And her story was far from over.
 
 <img width="1000" height="800" alt="image" src="https://github.com/user-attachments/assets/cff54517-d2b9-402b-8491-aa896b49abf9" />
 
-[Back to Overlord](../overlords.md)
+[Back to Overlord](../../overlords.md)
 
 ---

@@ -606,3 +606,4 @@ And the world would learn to live with the consequences of the greatest resurrec
 
 <img width="1024" height="1536" alt="image" src="https://github.com/user-attachments/assets/5215116c-f77c-4a40-8e49-95433215ed95" />
 
+[Back to Velmora](VMWindex.md)

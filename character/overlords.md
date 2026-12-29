@@ -40,10 +40,12 @@ The **Overlords’ Agreement** reshaped Grymmwald into a realm of calculated ten
 
 - ###  [Father Crow](overlords/father_crow/FCindex.md)
 - ###  [Queen Cruel](overlords/Queen_Cruel/QCindex.md)
-- ###  [Vorakhel](overlords/Vorakhel_the_darklord.md)
-- ###  [Isyra](overlords/Isyra.md)
-- ###  [Urmeth](overlords/Urmeth.md)
-- ###  [Bell](overlords/bell.md)
+- ###  [Vorakhel](overlords/Vorakhel/VDLindex.md)
+- ###  [Isyra](overlords/Isyra/Isyraindex.md)
+- ###  [Urmeth](overlords/Urmeth/UKNindex.md)
+- ###  [Bell](overlords/Bell/Bellindex.md)
 - ###  [Malqorath](overlords/Malqorath/MDKindex.md)
+- ###  [Draziel](overlords/Draziel/DCOindex.md)
+- ###  [Velmora](overlords/Velmora/VMWindex.md)
 
 [Back to Characters](characters.md)

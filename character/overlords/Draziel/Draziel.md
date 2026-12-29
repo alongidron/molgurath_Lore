@@ -124,3 +124,5 @@ To protect humanity.
 To face whatever threats would come next.
 
 <img width="1122" height="1402" alt="image" src="https://github.com/user-attachments/assets/960726cd-80ab-483c-8c2c-f161e736ed50" />
+
+[Back to Draziel](DCOindex.md)
